@@ -2,7 +2,7 @@
 
 This is a small practice repository for shipping a first pull request.
 
-It doesn't do much yet, but it's a real place to recieve contributions and
+It doesn't do much yet, but it's a real place to receive contributions and
 open pull requests against.
 
 ## Getting started
